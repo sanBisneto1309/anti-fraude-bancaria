@@ -1,0 +1,44 @@
+{
+  "ciclos_detectados": [
+    {
+      "caminho": [
+        "111",
+        "222",
+        "333",
+        "111"
+      ],
+      "tamanho": 3
+    },
+    {
+      "caminho": [
+        "444",
+        "555",
+        "444"
+      ],
+      "tamanho": 2
+    }
+  ],
+  "anomalias_ip": [
+    {
+      "ip": "10.0.0.5",
+      "dispositivo": "SamsungA52",
+      "entidades": [
+        "444",
+        "555"
+      ]
+    },
+    {
+      "ip": "192.168.1.1",
+      "dispositivo": "iPhone13",
+      "entidades": [
+        "111",
+        "222"
+      ]
+    }
+  ],
+  "resumo": {
+    "total_nos": 6,
+    "total_ciclos": 2,
+    "total_anomalias": 2
+  }
+}

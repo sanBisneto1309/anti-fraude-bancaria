@@ -1,0 +1,16 @@
+{
+  "entidades": [
+    {"id": "111", "tipo": "pessoa_fisica", "nome": "João"},
+    {"id": "222", "tipo": "pessoa_fisica", "nome": "Maria"},
+    {"id": "333", "tipo": "pessoa_juridica", "nome": "Empresa X"}
+  ],
+  "transacoes": [
+    {"origem": "111", "destino": "222", "valor": 5000, "timestamp": "2024-01-01T10:00:00"},
+    {"origem": "222", "destino": "333", "valor": 4800, "timestamp": "2024-01-01T10:05:00"},
+    {"origem": "333", "destino": "111", "valor": 4500, "timestamp": "2024-01-01T10:08:00"}
+  ],
+  "acessos": [
+    {"ip": "192.168.1.1", "dispositivo": "iPhone13", "entidade_id": "111"},
+    {"ip": "192.168.1.1", "dispositivo": "iPhone13", "entidade_id": "222"}
+  ]
+}

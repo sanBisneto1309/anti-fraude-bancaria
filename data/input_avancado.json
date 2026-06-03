@@ -1,0 +1,26 @@
+{
+  "entidades": [
+    {"id": "111", "tipo": "pessoa_fisica", "nome": "João"},
+    {"id": "222", "tipo": "pessoa_fisica", "nome": "Maria"},
+    {"id": "333", "tipo": "pessoa_juridica", "nome": "Empresa X"},
+    {"id": "444", "tipo": "pessoa_fisica", "nome": "Carlos"},
+    {"id": "555", "tipo": "pessoa_juridica", "nome": "Banco Y"},
+    {"id": "666", "tipo": "pessoa_fisica", "nome": "Pedro"}
+  ],
+  "transacoes": [
+    {"origem": "111", "destino": "222", "valor": 5000, "timestamp": "2024-01-01T10:00:00"},
+    {"origem": "222", "destino": "333", "valor": 4800, "timestamp": "2024-01-01T10:05:00"},
+    {"origem": "333", "destino": "111", "valor": 4500, "timestamp": "2024-01-01T10:08:00"},
+
+    {"origem": "111", "destino": "222", "valor": 5000, "timestamp": "2024-01-01T10:00:00"},
+
+    {"origem": "444", "destino": "555", "valor": 9000, "timestamp": "2024-01-02T08:00:00"},
+    {"origem": "555", "destino": "444", "valor": 8500, "timestamp": "2024-01-02T08:03:00"}
+  ],
+  "acessos": [
+    {"ip": "192.168.1.1", "dispositivo": "iPhone13", "entidade_id": "111"},
+    {"ip": "192.168.1.1", "dispositivo": "iPhone13", "entidade_id": "222"},
+    {"ip": "10.0.0.5", "dispositivo": "SamsungA52", "entidade_id": "444"},
+    {"ip": "10.0.0.5", "dispositivo": "SamsungA52", "entidade_id": "555"}
+  ]
+}
